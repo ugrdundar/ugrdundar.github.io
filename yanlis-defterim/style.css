@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f5ed; color: #1f3026; font: 1rem/1.65 system-ui, sans-serif; }
+main { max-width: 44rem; margin: clamp(1rem, 6vw, 4rem) auto; padding: clamp(1.2rem, 5vw, 2.8rem); background: #fffef9; border: 1px solid #e1e1d2; border-radius: 1.25rem; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+h1 { font-size: clamp(2.15rem, 6vw, 3rem); margin: 0 0 0.4rem; }
+h2 { margin: 1.65rem 0 0.4rem; font-size: 1.45rem; }
+p { margin: 0.35rem 0 0.9rem; overflow-wrap: anywhere; }
+.intro { color: #4b5c50; }
+nav { display: flex; flex-wrap: wrap; gap: 0.55rem 1.35rem; border-block: 1px solid #e1e1d2; margin: 1.2rem 0; padding: 0.75rem 0; }
+a { color: #285441; text-underline-offset: 0.16em; }
+a[aria-current] { font-weight: 650; }
+a:focus-visible { outline: 3px solid #ac6a16; outline-offset: 3px; }
+@media (max-width: 46rem) { main { margin-inline: 0.85rem; } }
