@@ -1,0 +1,21 @@
+:root{--bg:#FFF6EA;--kart:#FFFFFF;--yazi:#2B1D14;--soluk:#6E5B4D;--vurgu:#B83326;--kare:rgba(211,64,47,.07);--cizgi:rgba(43,29,20,.10)}
+@media (prefers-color-scheme:dark){:root{--bg:#1E1512;--kart:#2A1F1B;--yazi:#F7EEE6;--soluk:rgba(247,238,230,.72);--vurgu:#FF8A7A;--kare:rgba(255,138,122,.06);--cizgi:rgba(247,238,230,.12)}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--yazi);background-color:var(--bg);background-image:linear-gradient(90deg,var(--kare) 50%,transparent 50%),linear-gradient(var(--kare) 50%,transparent 50%);background-size:44px 44px;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:36px 16px 64px}
+header{text-align:center;margin-bottom:28px}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+header h1{margin:14px 0 2px;font-size:30px;font-weight:900;letter-spacing:.3px}
+header p{margin:0;color:var(--soluk)}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+nav a{padding:7px 16px;border-radius:999px;text-decoration:none;color:#fff;background:var(--vurgu);font-weight:700;font-size:14px}
+@media (prefers-color-scheme:dark){nav a{color:#2B1D14}}
+nav a[aria-current]{background:transparent;color:var(--vurgu);box-shadow:inset 0 0 0 2px var(--vurgu)}
+.dil{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--soluk);font-size:14px}
+.dil select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi)}
+section{background:var(--kart);border:1px solid var(--cizgi);border-left:4px solid var(--vurgu);border-radius:18px;padding:20px 22px;margin-bottom:14px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+section h2{margin:0 0 6px;font-size:19px}
+section p{margin:8px 0 0;overflow-wrap:break-word}
+a{color:var(--vurgu)}
+footer{text-align:center;color:var(--soluk);font-size:14px;margin-top:28px}
+[hidden]{display:none!important}
