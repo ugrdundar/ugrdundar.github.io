@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--gok:linear-gradient(180deg,#3E93D6,#A9DCF3);--toprak:#5B3823;--kagit:#FFF9E9;--yazi:#3A2415;--soluk:#F3DEC2;--baslik:#2F6B24;--cizgi:rgba(91,56,35,.18);--cim:#5FA83A;--koyu:#1D4E86}
+@media (prefers-color-scheme:dark){:root{--gok:linear-gradient(180deg,#10173F,#465089);--toprak:#2A1A12;--kagit:#352319;--yazi:#F1E1CB;--soluk:#D8BFA2;--baslik:#A5D77F;--cizgi:rgba(241,225,203,.16);--cim:#36652A}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--yazi);background:var(--toprak);font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[lang=ja]{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8;line-break:strict}
+[lang=ko]{font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all}
+header{text-align:center;color:#fff;background:var(--gok);border-bottom:22px solid var(--cim);padding:40px 20px 34px;text-shadow:0 1px 3px rgba(15,50,95,.55)}
+header img{width:92px;height:92px;border-radius:21px;box-shadow:0 8px 22px rgba(15,50,95,.35)}
+.ad{margin:14px 0 0;font-weight:700}
+h1{margin:0 0 4px;font-size:34px;line-height:1.2;font-weight:800;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+.alt{margin:0}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:14px;text-decoration:none;text-shadow:none;font-weight:700;color:#fff;background:var(--koyu)}
+nav a[aria-current]{background:#FFF9E9;color:#3A2415}
+.dil{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-weight:600}
+.dil select{font:inherit;min-height:44px;padding:0 12px;border-radius:12px;border:0;background:#FFF9E9;color:#3A2415}
+article{max-width:720px;margin:28px auto 0;padding:10px 26px;border-radius:20px;background:var(--kagit)}
+@media (max-width:760px){article{margin:20px 12px 0;padding:6px 20px}h1{font-size:30px}}
+section{padding:20px 0}
+section+section{border-top:1px solid var(--cizgi)}
+h2{margin:0 0 4px;font-size:20px;line-height:1.35;color:var(--baslik);text-wrap:balance}
+section p{margin:0;overflow-wrap:break-word;text-wrap:pretty}
+section a{color:var(--baslik)}
+:focus-visible{outline:3px solid #F8B93A;outline-offset:3px}
+footer{text-align:center;color:var(--soluk);font-size:15px;padding:26px 16px 48px}
+[hidden]{display:none!important}
