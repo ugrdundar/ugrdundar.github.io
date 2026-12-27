@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--gok:linear-gradient(180deg,#8FD0F0,#E9F6F4);--yer:#DDEBC8;--kagit:#FFF7E8;--yazi:#2E2440;--baslik:#A03E29;--cizgi:rgba(46,36,64,.15);--tepe:#86BE6A;--ust:#2E2440;--dugme:#2E2440;--dugmeyazi:#FFF7E8;--secili:#FFF7E8;--seciliyazi:#2E2440}
+@media (prefers-color-scheme:dark){:root{--gok:linear-gradient(180deg,#2A2246,#7A4F78);--yer:#1F2B25;--kagit:#2C2838;--yazi:#F3E8DA;--baslik:#F7B79F;--cizgi:rgba(243,232,218,.16);--tepe:#3F6349;--ust:#FFF3E2;--dugme:#1C1730;--dugmeyazi:#FFF3E2;--secili:#FFF7E8;--seciliyazi:#2E2440}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--yazi);background:var(--yer);font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[lang=ja]{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8;line-break:strict}
+[lang=ko]{font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all}
+header{text-align:center;color:var(--ust);background:var(--gok);border-bottom:22px solid var(--tepe);padding:40px 20px 34px}
+header img{width:92px;height:92px;border-radius:21px;box-shadow:0 8px 22px rgba(46,36,64,.28)}
+.ad{margin:14px 0 0;font-weight:700}
+h1{margin:0 0 4px;font-size:34px;line-height:1.2;font-weight:800;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+.alt{margin:0}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:14px;text-decoration:none;font-weight:700;color:var(--dugmeyazi);background:var(--dugme)}
+nav a[aria-current]{background:var(--secili);color:var(--seciliyazi)}
+.dil{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-weight:600}
+.dil select{font:inherit;min-height:44px;padding:0 12px;border-radius:12px;border:0;background:#FFF7E8;color:#2E2440}
+article{max-width:720px;margin:28px auto 0;padding:10px 26px;border-radius:20px;background:var(--kagit)}
+@media (max-width:760px){article{margin:20px 12px 0;padding:6px 20px}h1{font-size:30px}}
+section{padding:20px 0}
+section+section{border-top:1px solid var(--cizgi)}
+h2{margin:0 0 4px;font-size:20px;line-height:1.35;color:var(--baslik);text-wrap:balance}
+section p{margin:0;overflow-wrap:break-word;text-wrap:pretty}
+section a{color:var(--baslik)}
+:focus-visible{outline:3px solid #C8553D;outline-offset:3px}
+footer{text-align:center;color:var(--yazi);font-size:15px;padding:26px 16px 48px}
+[hidden]{display:none!important}
