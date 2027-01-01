@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ust:#1F8A83;--alt:#0B4A4B;--zemin:#F2F2F7;--kagit:#fff;--yazi:#1B2426;--vurgu:#0F6F69;--cizgi:rgba(10,50,50,.12)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--yazi);background:var(--zemin);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[lang=ja]{font-family:"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8;line-break:strict}
+[lang=ko]{font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all}
+header{text-align:center;color:#fff;background:linear-gradient(160deg,var(--ust),var(--alt));padding:36px 20px 26px}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+h1{margin:14px 0 4px;font-size:34px;font-weight:800;line-height:1.2}
+.alt{margin:0;color:#E3F3F1;text-wrap:balance;word-break:auto-phrase}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;text-decoration:none;font-weight:600;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+nav a[aria-current]{background:#fff;border-color:#fff;color:var(--alt)}
+.dil{display:inline-flex;align-items:center;gap:10px;margin:16px 0 0;font-weight:600}
+.dil select{font:inherit;min-height:44px;padding:0 12px;border-radius:12px;border:0;background:#fff;color:var(--yazi)}
+article{max-width:720px;margin:28px auto 0;padding:8px 28px;border-radius:20px;background:var(--kagit);box-shadow:0 2px 14px rgba(10,50,50,.08)}
+@media (max-width:760px){article{margin:20px 12px 0;padding:4px 20px}h1{font-size:29px}}
+section{padding:19px 0}
+section+section{border-top:1px solid var(--cizgi)}
+h2{margin:0 0 4px;font-size:20px;font-weight:700;line-height:1.4;color:var(--vurgu);text-wrap:balance}
+section p{margin:0;overflow-wrap:break-word;text-wrap:pretty}
+section ul{margin:12px 0 0;padding-left:20px}
+section a{color:var(--vurgu)}
+:focus-visible{outline:3px solid #E8684A;outline-offset:3px}
+footer{text-align:center;color:#55666A;font-size:15px;padding:26px 16px 48px}
+[hidden]{display:none!important}
